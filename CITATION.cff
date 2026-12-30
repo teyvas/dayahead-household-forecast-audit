@@ -5,9 +5,9 @@ authors:
   - family-names: Tursunov
     given-names: Feruz
     affiliation: "Ala-Too International University, Bishkek, Kyrgyzstan"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO
+    orcid: "https://orcid.org/0009-0000-0020-1409"   
 # co-authors to be added here if agreed
-date-released: 2026-12-27   # TODO: date of the public release
+date-released: 2026-12-30  
 version: "1.0"
 license: [MIT, CC-BY-4.0]
-# repository-code: "https://github.com/TODO"   # TODO: GitHub URL
+repository-code: "https://github.com/teyvas/dayahead-household-forecast-audit" 
