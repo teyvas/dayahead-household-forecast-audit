@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "How day-ahead household load forecasts are evaluated: data and code"
+authors:
+  - family-names: Tursunov
+    given-names: Feruz
+    affiliation: "Ala-Too International University, Bishkek, Kyrgyzstan"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO
+# co-authors to be added here if agreed
+date-released: 2026-12-27   # TODO: date of the public release
+version: "1.0"
+license: [MIT, CC-BY-4.0]
+# repository-code: "https://github.com/TODO"   # TODO: GitHub URL

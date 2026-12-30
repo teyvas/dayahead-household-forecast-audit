@@ -1,0 +1,12 @@
+# REFIT data are downloaded, not committed
+4_refit_experiment/data/*
+!4_refit_experiment/data/README.md
+# local caches and environments
+4_refit_experiment/cache/
+*.pkl
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# output of 3_coding/make_tables.py
+3_coding/table2_rebuilt.csv

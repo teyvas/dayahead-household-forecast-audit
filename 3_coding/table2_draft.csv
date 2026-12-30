@@ -1,0 +1,18 @@
+table,item,yes,no,unclear_or_na,n
+Table 2,Any naive or persistence baseline,11,9,0,20
+Table 2,Seasonal-naive or persistence-ensemble baseline,9,11,0,20
+Table 2,Headline gain stated against a seasonal baseline,3,16,1,20
+Table 2,"Scale-free error metric (MASE, NRMSE, skill score, R2)",5,15,0,20
+Table 2,MAPE reported for single households,12,8,0,20
+Table 2,Chronological or rolling-origin split,16,2,2,20
+Table 2,Per-household results or their distribution,13,6,1,20
+Table 2,Statistical significance test,2,18,0,20
+Table S1,Scaling fitted on training data only,6,1,13,20
+Table S1,Horizon set-up and look-back window stated,13,0,7,20
+Table S1,Multi-step strategy stated,12,8,0,20
+Table S1,Training regime stated,19,0,1,20
+Table S1,Missing-data handling reported,9,11,0,20
+Table S1,Probabilistic forecast scored with a proper score,6,1,13,20
+Table S1,Model size or computing time reported,7,13,0,20
+Table S1,All data publicly available,14,5,1,20
+Table S1,Code published,5,15,0,20

@@ -1,0 +1,61 @@
+﻿rec_id,title_judgement_Y_N_R,title_short,comment
+R0222,Y,Short-Term Load Forecasting in Off-Grid Residential Microgrids (stacked LSTM),probably aggregate microgrid -> likely E1 at abstract stage
+R1786,N,Household EV Charging Demand Prediction,EV charging only
+R2089,Y,Forecasting and control system for the electricity purchased by households,
+R0953,N,Residential heating load forecast (Dendrite net),"heat, not electricity"
+R0803,N,Prediction of shear wall residential beam height,off topic
+R1447,N,MLP + metaheuristics predicting heating load in residential buildings,"heating load, simulation"
+R1754,Y,Adjusted feature-aware kNN for short-term residential building load forecasting,
+R1731,Y,"Short-term load forecasting for a single household (CNN, data augmentation)",
+R1243,Y,Short-term individual residential load forecasting (feature engineering),
+R2025,N,Power consumption of a single domestic electric water heater,single appliance
+R0333,Y,"Global probabilistic short-term forecasting of individual households (Botman 2025, seed)",
+R1068,Y,Vector auto-regression predictive model for smart meter,
+R1747,Y,Residential electricity consumption prediction (ensemble learning),
+R1850,N,Domestic hot water consumption in Finnish apartments,water
+R0586,Y,Short-term forecasting of household energy consumption (RNN),
+R1732,Y,Short-term load forecasting on smart meter via deep learning,
+R1320,Y,Early prediction of electrical energy consumption in households (ML),
+R1086,Y,Hybrid short-term forecasting for residential loads (EMD + ELM),
+R0976,N,Predict French residential buildings' energy performance,building stock / EPC
+R0462,Y,CNN-LSTM residential electricity load forecasting,
+R1833,N,"Forecasting domestic energy consumption, Nordic countries",national level
+R0226,Y,"One-day-ahead high-resolution residential demand forecasting, PV household",
+R0046,R,Review: AI analytics for smart-meter data,review -> Table 1 candidate
+R0115,Y,Leakage-aware dual-stream short-term residential energy forecasting,
+R0886,Y,Aggregate load forecasting in residential smart grids,aggregate -> likely E1
+R1821,Y,Residential short-term load forecasting using CNNs,
+R0433,Y,Explainable deep learning to predict residential electricity demand,
+R0130,N,EMS based on fuzzy logic for residential microgrids,"control, not forecasting"
+R1075,Y,Dynamic ensemble method for residential short-term load forecasting,
+R0772,Y,Optimal load prediction in a smart metering network (random forest),
+R1147,Y,Explainable AI for predicting daily household energy usages,daily resolution -> likely E2
+R1725,N,Residential virtual power plant with PV forecasting,"PV, not load"
+R0557,N,Window opening probability in residential buildings,off topic
+R1466,Y,Deep learning for short-term residential load forecasting in smart grid,
+R0164,Y,High-resolution smart meter load forecasting in Morocco,
+R0371,N,Predicting dwelling heat load from heat pump data,heat
+R1627,N,Battery management for household PV based on production forecast,PV
+R0072,Y,Federated stacking for residential short-term load forecasting,
+R1805,Y,Predicting household power consumption using CNN-LSTM,
+R1347,Y,Forecasting peak and appliance-level demand using smart meter data,
+R0120,Y,Edge-optimised interpretable DL for residential load prediction,
+R0779,Y,Blockchain-enabled domestic power consumption monitoring and forecasting,
+R0146,Y,Flexibility-aware residential consumption forecasting (ML + foundation model),
+R1878,Y,Forecasting residential energy consumption using SVR,
+R1706,Y,Predicting intra-day load profiles under time-of-use tariffs (smart meter),
+R1876,N,Forecasting of Sudan Airways domestic services total cost,off topic ('domestic' flight)
+R1676,N,Residential solar energy consumption of the United States,national
+R0505,N,Heating/cooling loads of Athenian residential buildings (simulation),"heat/cool, simulated"
+R1710,N,Heating load in residential area (BP network),heat
+R0400,Y,Short-term load forecasting: residential and commercial load,
+R1818,Y,Residential electric load forecasting (mutual information + BP),
+R1935,Y,Sparse coding approach to household electricity demand forecasting,
+R1376,Y,Multi-agent simulation of human activity for residential load forecasting,possibly simulated data -> E3
+R1854,N,Chinese residential electricity consumption estimation and forecast (micro-data),national/annual
+R0489,N,Digital twin and nature-based solutions for urban design,off topic
+R1198,Y,"Electricity consumption in residential buildings (transfer learning, attention-LSTM)",
+R1304,Y,Comparison of forecasting methods for energy demands in single-family homes,
+R0498,Y,Statistical vs deep learning for short-term household energy forecasting,
+R1330,N,SOFC-CHP in a single-family house with model predictive control,control
+R1950,N,Heating and hot water prediction system for residential district,heat

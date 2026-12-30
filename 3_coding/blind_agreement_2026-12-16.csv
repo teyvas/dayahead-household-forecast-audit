@@ -1,0 +1,36 @@
+id,column,reviewer,claude,compared,agree,final,final_source,round
+R0053,naive_baseline,none,seasonal-24,yes,NO,seasonal-24,reviewer after discussion,1
+R0053,gain_reference_baseline,seasonal,seasonal,yes,yes,seasonal,reviewer,1
+R0053,split,chronological,chronological,"yes (filled later, 16 Dec)",yes,chronological,reviewer,2
+R0053,per_household_results,,no,no (blank),,no,Claude (AI-filled),
+R0053,significance_test,,other,no (blank),,other,Claude (AI-filled),
+R0053,mape_used,yes,yes,yes,yes,yes,reviewer,1
+R0053,scale_free_metric,yes,no,yes,NO,yes,reviewer after discussion,1
+R0461,naive_baseline,,none,no (blank),,none,Claude (AI-filled),
+R0461,gain_reference_baseline,deep,deep,yes,yes,deep,reviewer,1
+R0461,split,unclear,unclear,"yes (filled later, 16 Dec)",yes,unclear,reviewer,2
+R0461,per_household_results,yes,yes,yes,yes,yes,reviewer,1
+R0461,significance_test,none,none,yes,yes,none,reviewer,1
+R0461,mape_used,yes,yes,yes,yes,yes,reviewer,1
+R0461,scale_free_metric,no,no,yes,yes,no,reviewer,1
+R0485,naive_baseline,,none,no (blank),,none,Claude (AI-filled),
+R0485,gain_reference_baseline,deep,deep,yes,yes,deep,reviewer,1
+R0485,split,chronological,chronological,"yes (filled later, 16 Dec)",yes,chronological,reviewer,2
+R0485,per_household_results,yes,yes,yes,yes,yes,reviewer,1
+R0485,significance_test,none,none,yes,yes,none,reviewer,1
+R0485,mape_used,yes,yes,yes,yes,yes,reviewer,1
+R0485,scale_free_metric,no,no,yes,yes,no,reviewer,1
+R0847,naive_baseline,,seasonal-24,no (blank),,seasonal-24,Claude (AI-filled),
+R0847,gain_reference_baseline,deep,none-stated,yes,NO,deep,reviewer after discussion,1
+R0847,split,chronological,chronological,"yes (filled later, 16 Dec)",yes,chronological,reviewer,2
+R0847,per_household_results,no,yes,yes,NO,no,reviewer after discussion,1
+R0847,significance_test,none,none,yes,yes,none,reviewer,1
+R0847,mape_used,no,no,yes,yes,no,reviewer,1
+R0847,scale_free_metric,no,no,yes,yes,no,reviewer,1
+R1106,naive_baseline,,last-value,no (blank),,last-value,Claude (AI-filled),
+R1106,gain_reference_baseline,none-stated,none-stated,yes,yes,none-stated,reviewer,1
+R1106,split,chronological,chronological,"yes (filled later, 16 Dec)",yes,chronological,reviewer,2
+R1106,per_household_results,yes,yes,yes,yes,yes,reviewer,1
+R1106,significance_test,none,none,yes,yes,none,reviewer,1
+R1106,mape_used,yes,yes,yes,yes,yes,reviewer,1
+R1106,scale_free_metric,no,no,yes,yes,no,reviewer,1

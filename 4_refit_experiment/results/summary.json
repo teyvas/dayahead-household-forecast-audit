@@ -1,0 +1,78 @@
+{
+ "houses_kept": 14,
+ "test_days_median": 109,
+ "mape_undefined_or_over_1000pct_ridge": 0.0003223726627981947,
+ "gain_median_pct": {
+  "last_value": 21.9,
+  "seasonal_24": 16.7,
+  "seasonal_168": 16.1,
+  "persistence_ens": -0.8
+ },
+ "gain_pooled_pct": {
+  "last_value": 23.9,
+  "seasonal_24": 13.5,
+  "seasonal_168": 16.0,
+  "persistence_ens": -0.9
+ },
+ "dm_verdicts": {
+  "last_value": {
+   "ridge better": 11,
+   "no significant difference": 3,
+   "ridge worse": 0
+  },
+  "seasonal_24": {
+   "ridge better": 9,
+   "no significant difference": 5,
+   "ridge worse": 0
+  },
+  "seasonal_168": {
+   "ridge better": 10,
+   "no significant difference": 4,
+   "ridge worse": 0
+  },
+  "persistence_ens": {
+   "ridge better": 1,
+   "no significant difference": 12,
+   "ridge worse": 1
+  }
+ },
+ "zMAE_median": {
+  "last_value": 0.729,
+  "persistence_ens": 0.523,
+  "ridge": 0.531,
+  "seasonal_168": 0.64,
+  "seasonal_24": 0.632
+ },
+ "aggregation_MASE_median": {
+  "1": {
+   "last_value": 1.216,
+   "persistence_ens": 0.836,
+   "ridge": 0.874,
+   "seasonal_168": 1.018,
+   "seasonal_24": 0.969
+  },
+  "5": {
+   "last_value": 1.558,
+   "persistence_ens": 0.908,
+   "ridge": 0.906,
+   "seasonal_168": 1.134,
+   "seasonal_24": 1.094
+  },
+  "14": {
+   "last_value": 2.004,
+   "persistence_ens": 0.96,
+   "ridge": 0.995,
+   "seasonal_168": 1.168,
+   "seasonal_24": 1.155
+  }
+ },
+ "notes": [
+  "load_hourly v2: hour valid if >=54 of 60 minutes observed (v1 counted readings with an expected rate from the first 100k rows; REFIT sampling is irregular)",
+  "aggregates: MIN_TRAIN_ORIGINS relaxed to 120 (homes 180); per-home results unchanged",
+  "ridge alpha at grid maximum (1000) for 13 of 14 homes"
+ ],
+ "alpha_counts": {
+  "1000.0": 13,
+  "100.0": 1
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "R0053": {
+  "naive_baseline": "seasonal-24",
+  "gain_reference_baseline": "seasonal",
+  "split": "chronological",
+  "per_household_results": "no",
+  "significance_test": "other",
+  "metrics": "MSE; MAE; MAPE; R2; Pearson r; cosine similarity; Frechet distance",
+  "mape_used": "yes",
+  "scale_free_metric": "no",
+  "page_evidence": "naive_baseline:p6 naive seasonal + SARIMA; gain:p2 + p11 conclusion; split:p5 80/10/10 chronological; per_household:pooled windows, subgroup results only; significance:p8-9 Friedman + Holm-corrected Wilcoxon; metrics:p5-6",
+  "notes": "Seasonal cycle length of the naive baseline to confirm (24h assumed). Results by ACORN group and building type, not per household. LCL 560 of 5561 households sampled; Pecan Street 73."
+ },
+ "R0461": {
+  "naive_baseline": "none",
+  "gain_reference_baseline": "deep",
+  "split": "unclear",
+  "per_household_results": "yes",
+  "significance_test": "none",
+  "metrics": "MAE; MSE; MAPE",
+  "mape_used": "yes",
+  "scale_free_metric": "no",
+  "page_evidence": "baselines:p8 ETSformer, Crossformer, TSMixer, MTL-GRU, VAE-LF; gain:abstract \"over 8% MAE\"; split:p7 60/20/20 (order not stated); per_household:p8 Table results per dataset = one house each; metrics:p6-9",
+  "notes": "Each dataset is one household (AMPds2, UK-DALE house 1, UMass C and D). Gain = same deep models with vs without ERKG. Code on GitHub (p1)."
+ },
+ "R0485": {
+  "naive_baseline": "none",
+  "gain_reference_baseline": "deep",
+  "split": "chronological",
+  "per_household_results": "yes",
+  "significance_test": "none",
+  "metrics": "RMSE; MAPE; SMAPE; MAE",
+  "mape_used": "yes",
+  "scale_free_metric": "no",
+  "page_evidence": "gain:abstract CNN+BiLSTM RMSE 0.2811 to 0.2209 vs same model without features; split:p8 80/10/10 chronological; per_household:p12 share of users by size of improvement + p14 LCL 9 of 11 users; significance:conclusion p15 no confidence intervals; metrics:p8",
+  "notes": "CHECK: \"ideal\" results use shape labels of the test day itself (p6, authors call it a proof of concept); practical results in Tables 8 and 10. per_household = distribution of improvements described in text, not per-household error table."
+ },
+ "R0847": {
+  "naive_baseline": "seasonal-24",
+  "gain_reference_baseline": "none-stated",
+  "split": "chronological",
+  "per_household_results": "yes",
+  "significance_test": "none",
+  "metrics": "RMSE; MAE; R2",
+  "mape_used": "no",
+  "scale_free_metric": "no",
+  "page_evidence": "naive_baseline:p18-19 mean model + persistence (last day); split:p17 CER May-Sep 9 train, Sep 10-30 test; LCL to May 31 train, Jun 1-21 test; per_household:Table 6 p24 mean (variance) over 201 users; metrics:p16 + Table 6",
+  "notes": "Read the SSRN preprint version (journal: IEEE Trans. Artif. Intell. 2024). Abstract and conclusion say \"better than other predictors\" without naming one. per_household = mean and variance across users, no per-household table."
+ },
+ "R1106": {
+  "naive_baseline": "last-value",
+  "gain_reference_baseline": "none-stated",
+  "split": "chronological",
+  "per_household_results": "yes",
+  "significance_test": "none",
+  "metrics": "MAE; RMSE; MAPE; MAPE shifted (1-step-shifting); correlation",
+  "mape_used": "yes",
+  "scale_free_metric": "no",
+  "page_evidence": "naive_baseline:p2-3 persistence E(t+1)=E(t); split:p6 67/16/9 days; per_household:Fig. 4 p7 per household ID; metrics:p5 + Table VI",
+  "notes": "Paper is about the persistence forecast effect, not a new model, so no headline gain. Day-ahead multi-step forecasts are a small part (Fig. 6, Table V). \"Significantly better\" (p8) without a test."
+ },
+ "_meta": {
+  "made": "2026-12-13T15:20:17.339757Z",
+  "note": "Claude drafts for the 5 blind-set studies, key columns only, made before opening coding_blind_FT.xlsx"
+ }
+}

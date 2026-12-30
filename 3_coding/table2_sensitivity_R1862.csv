@@ -1,0 +1,9 @@
+item,yes_n20,yes_n19_without_R1862
+Any naive or persistence baseline,11,10
+Seasonal-naive or persistence-ensemble baseline,9,8
+Headline gain stated against a seasonal baseline,3,3
+Scale-free error metric,5,5
+MAPE reported for single households,12,11
+Chronological or rolling-origin split,16,15
+Per-household results or their distribution,13,13
+Statistical significance test,2,2
